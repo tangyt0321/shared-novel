@@ -1,1 +1,21 @@
-{}
+{
+  "mobileNavbarCommands": [
+    "app:show-tab-switcher",
+    "switcher:open",
+    "app:go-back",
+    "app:go-forward",
+    "obsidian-git:push2"
+  ],
+  "mobileNativeInterface": false,
+  "mobileToolbarButtons": [
+    "editor:attach-file",
+    "editor:toolbar-commands",
+    "editor:insert-wikilink",
+    "editor:undo",
+    "editor:redo",
+    "editor:formatting-keyboard",
+    "editor:block-keyboard",
+    "editor:contextual-options",
+    "obsidian-git:push"
+  ]
+}
