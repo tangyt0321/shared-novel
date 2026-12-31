@@ -1,0 +1,10 @@
+{
+	"id": "plugin-sync",
+	"name": "StoreSync",
+	"version": "1.4.1",
+	"minAppVersion": "1.8.7",
+	"description": "Share community plugins across all your vaults through a single shared store. New vaults connect automatically.",
+	"author": "kukan",
+	"authorUrl": "https://github.com/likangjie110",
+	"isDesktopOnly": true
+}

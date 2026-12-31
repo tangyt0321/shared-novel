@@ -1,0 +1,8 @@
+.plugin-sync-modal p {
+	margin-bottom: 0.5em;
+}
+
+.plugin-sync-hint {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}

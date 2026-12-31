@@ -1,0 +1,18 @@
+{
+  "storePath": "~/.obsidian-plugin-store",
+  "autoEnableNew": false,
+  "seenPluginIds": [
+    "agent-client",
+    "latex-notes",
+    "obsidian-git",
+    "obsidian-latex-suite",
+    "obsidian-pandoc",
+    "pdf-plus",
+    "realclaudian",
+    "table-editor-obsidian",
+    "plugin-sync"
+  ],
+  "includeSettings": true,
+  "overwriteSettings": false,
+  "enableAfterInstall": true
+}
