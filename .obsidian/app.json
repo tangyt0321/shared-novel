@@ -17,5 +17,6 @@
     "editor:block-keyboard",
     "editor:contextual-options",
     "obsidian-git:push"
-  ]
+  ],
+  "alwaysUpdateLinks": true
 }
